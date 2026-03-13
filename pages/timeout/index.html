@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Przerwane przekierowanie</title>
+
+<meta name="description" content="Próba przekierowania nie została ukończona.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/timeout.css">
+
+<style>
+  .box { opacity: 0; }
+  body.ready .box { opacity: 1; transition: opacity .2s ease; }
+</style>
+</head>
+<body>
+<main class="box" aria-label="Przerwane przekierowanie">
+    <div class="head">
+        <div class="badge" aria-hidden="true">
+            <span class="badge-dot"></span>
+        </div>
+
+        <div>
+            <div class="title" id="timeoutSubtitle">Przerwane przekierowanie</div>
+            <div class="subtitle">Nie udało się dokończyć tej próby</div>
+        </div>
+    </div>
+
+    <div class="content">
+        <section class="notice" aria-label="Informacja o przerwanym przekierowaniu">
+            <h1 class="notice-title" id="timeoutTitle">Nie udało się ukończyć przekierowania</h1>
+
+            <p class="notice-text" id="timeoutMessage">
+                Ta próba przekierowania nie została ukończona. Możesz spróbować ponownie albo wrócić do panelu.
+            </p>
+
+            <div class="actions">
+                <a class="btn clickable" id="retryBtn" href="../../" draggable="false">Spróbuj ponownie</a>
+                <a class="btn clickable" id="backBtn" href="../../" draggable="false">Powróć do panelu</a>
+            </div>
+        </section>
+
+        <div class="note">
+            Jeśli problem się powtarza, rozpocznij nową próbę z poziomu panelu.
+        </div>
+    </div>
+</main>
+
+<script src="../../js/redirect-profiles.js"></script>
+<script src="../../js/timeout.js"></script>
+</body>
+</html>

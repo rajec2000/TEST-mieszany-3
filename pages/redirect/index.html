@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Przekierowanie</title>
+
+<meta name="description" content="Strona pośrednia przekierowania.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+
+<meta http-equiv="X-Frame-Options" content="DENY">
+
+<style>
+  .wrap { opacity: 0; }
+  body.ready .wrap { opacity: 1; transition: opacity .2s ease; }
+</style>
+
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/redirect.css">
+</head>
+<body>
+
+<div class="wrap">
+    <section class="card" aria-label="Strona przekierowania">
+        <div class="head">
+            <div class="badge" id="badge" aria-hidden="true">
+                <span class="badge-dot" id="badgeDot"></span>
+            </div>
+            <div>
+                <h1 class="title" id="pageTitle">Przekierowanie</h1>
+                <div class="subtitle" id="subtitleText">Dostęp zostanie odblokowany po zakończeniu odliczania</div>
+            </div>
+        </div>
+
+        <div class="body">
+            <div class="info-box">
+                <div class="label">Dokąd prowadzi ten link</div>
+                <div class="value-main" id="docName">Ładowanie danych...</div>
+                <div class="value-sub" id="docSection">Trwa przygotowywanie informacji o przekierowaniu</div>
+
+                <div class="target">
+                    <span class="target-dot" aria-hidden="true"></span>
+                    <div class="target-text" id="targetText">—</div>
+
+                    <button class="copy-btn" id="copyBtn" type="button" aria-label="Kopiuj link" data-toast="Skopiowano">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M9 9.5A2.5 2.5 0 0 1 11.5 7h5A2.5 2.5 0 0 1 19 9.5v7a2.5 2.5 0 0 1-2.5 2.5h-5A2.5 2.5 0 0 1 9 16.5v-7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M15 7V6.5A2.5 2.5 0 0 0 12.5 4h-5A2.5 2.5 0 0 0 5 6.5v7A2.5 2.5 0 0 0 7.5 16H9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>Kopiuj</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="counter-wrap">
+                <div class="counter-shell">
+                    <div class="counter-glow"></div>
+                    <div class="counter-ring" id="counterRing" style="--p:0;">
+                        <div class="counter">
+                            <div class="counter-time" id="timerText">5s</div>
+                            <div class="counter-unit" id="timerUnit">pozostało</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="counter-note" id="counterNote">
+                    Po zakończeniu odliczania przycisk zostanie odblokowany. Będzie można wejść do wybranego miejsca.
+                </div>
+            </div>
+
+            <div class="actions">
+                <a class="enter-btn" id="enterBtn" href="javascript:void(0)" aria-disabled="true">
+                    <span class="btn-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M8 5L16 12L8 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span id="btnText">Poczekaj 5 sekund</span>
+                </a>
+
+                <div class="helper" id="helperText">
+                    Za chwilę będziesz mógł wejść do wybranego miejsca.
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Strona pośrednia służąca bezpiecznemu i świadomemu przekierowaniu.
+        </div>
+    </section>
+</div>
+
+<script src="../../js/redirect-profiles.js"></script>
+<script src="../../js/redirect.js"></script>
+</body>
+</html>

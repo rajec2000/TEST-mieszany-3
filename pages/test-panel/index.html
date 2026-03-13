@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel testowy</title>
+
+<meta name="description" content="Panel testowy sprawdzający linki i przekierowania.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/test-panel.css">
+</head>
+<body>
+<main class="page">
+  <section class="hero">
+    <div class="hero-badge" aria-hidden="true"><span></span></div>
+    <div class="hero-copy">
+      <h1>Panel testowy</h1>
+      <p>Sprawdzanie linków, szybkich przekierowań i profili redirectu.</p>
+    </div>
+  </section>
+
+  <section class="controls">
+    <button class="btn primary" id="runTestsBtn" type="button">Uruchom testy</button>
+    <a class="btn" href="../../">Powróć do panelu</a>
+  </section>
+
+  <section class="redirect-test" aria-label="Ręczny test przekierowania">
+    <div class="redirect-test-head">
+      <h2>Test przekierowania</h2>
+      <p>Wpisz key GO, profil redirect albo link z panelu, aby uruchomić test w nowej karcie.</p>
+    </div>
+
+    <div class="redirect-test-controls">
+      <input id="redirectTestInput" class="redirect-input" type="text" autocomplete="off" spellcheck="false" placeholder="np. tempvoice albo pages/go/index.html?key=tempvoice">
+      <button class="btn primary" id="runRedirectTestBtn" type="button">Testuj przekierowanie</button>
+    </div>
+
+    <div class="redirect-test-status" id="redirectTestStatus">Brak testu</div>
+  </section>
+
+  <section class="summary" id="summary">
+    <article class="summary-card">
+      <div class="summary-label">Wszystkie</div>
+      <div class="summary-value" id="summaryAll">0</div>
+    </article>
+    <article class="summary-card ok">
+      <div class="summary-label">OK</div>
+      <div class="summary-value" id="summaryOk">0</div>
+    </article>
+    <article class="summary-card warn">
+      <div class="summary-label">Ostrzeżenia</div>
+      <div class="summary-value" id="summaryWarn">0</div>
+    </article>
+    <article class="summary-card err">
+      <div class="summary-label">Błędy</div>
+      <div class="summary-value" id="summaryErr">0</div>
+    </article>
+  </section>
+
+  <section class="status-box" id="statusBox">
+    <div class="status-title" id="statusTitle">Gotowe do uruchomienia</div>
+    <div class="status-text" id="statusText">Kliknij „Uruchom testy”, aby sprawdzić wszystkie pozycje z panelu.</div>
+  </section>
+
+  <section class="results-wrap">
+    <div class="results-head">
+      <h2>Wyniki</h2>
+      <div class="results-note" id="resultsNote">Brak wyników</div>
+    </div>
+    <div class="results-list" id="resultsList"></div>
+  </section>
+</main>
+
+<script src="../../js/go-profiles.js"></script>
+<script src="../../js/redirect-profiles.js"></script>
+<script src="../../js/test-panel.js"></script>
+</body>
+</html>

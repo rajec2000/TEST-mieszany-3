@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logi integracji</title>
+
+<meta name="description" content="Logi integracji – zdarzenia techniczne i integracyjne serwera.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/pages.css">
+</head>
+<body>
+<main id="page">
+  <div class="col">
+      <section class="box" aria-label="Logi integracji">
+          <div class="head">
+              <div class="badge"><span class="badge-dot" aria-hidden="true"></span></div>
+              <div>
+                  <div class="title">Logi integracji</div>
+                  <div class="hint">Zdarzenia techniczne i integracyjne serwera</div>
+              </div>
+          </div>
+
+          <ul class="list" id="eventsList">
+              <li class="label">Obejmuje:</li>
+
+              <li class="events-scroll-wrap">
+                  <div class="events-shell">
+                      <div class="events-viewport" id="eventsViewport">
+                          <ul class="events-inner">
+                              <li class="cat" data-cat="Aplikacje">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Aplikacje"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Aplikacje</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Dodanie aplikacji</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie aplikacji</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana uprawnień komend aplikacji</span></li>
+                                  </ul>
+                              </li>
+							  <li class="cat" data-cat="Emoji">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Emoji"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Emoji</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie emoji</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie emoji</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy emoji</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana ról emoji</span></li>
+                                  </ul>
+                              </li>
+							  <li class="cat" data-cat="Wydarzenia">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Wydarzenia"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Wydarzenia</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana lokalizacji wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana opisu wydarzenia</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana poziomu prywatności wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana czasu rozpoczęcia wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana czasu zakończenia wydarzenia</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana statusu wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana obrazu wydarzenia</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zapisanie się użytkownika na wydarzenie</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Wypisanie się użytkownika z wydarzenia</span></li>
+                                  </ul>
+                              </li>
+							  <li class="cat" data-cat="Ankiety">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Ankiety"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Ankiety</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie ankiety</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie ankiety</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zakończenie ankiety</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Dodanie głosu do ankiety</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie głosu z ankiety</span></li>
+                                  </ul>
+                              </li>
+							  <li class="cat" data-cat="Scena">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Scena"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Scena</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Rozpoczęcie sceny</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zakończenie sceny</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana tematu sceny</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana prywatności sceny</span></li>
+								  </ul>
+                              </li>
+							  <li class="cat" data-cat="Naklejki">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Naklejki"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Naklejki</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie naklejki</</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie naklejki</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy naklejki</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana opisu naklejki</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana powiązanej emoji naklejki</span></li>
+								  </ul>
+                              </li>
+							  <li class="cat" data-cat="Panel dźwięków">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Panel dźwięków"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Panel dźwięków</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Przesłanie dźwięku do panelu dźwięków</</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy dźwięku w panelu dźwięków</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana głośności dźwięku w panelu dźwięków</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana emoji dźwięku w panelu dźwięków</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie dźwięku z panelu dźwięków</span></li>
+                              </li>
+							  <li class="cat" data-cat="Wątki">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Wątki"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Wątki</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie wątku</</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie wątku</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy wątku</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana trybu wolnego wątku</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana czasu automatycznej archiwizacji wątku</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Archiwizacja wątku</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Przywrócenie wątku z archiwum</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zablokowanie wątku</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Odblokowanie wątku</span></li>
+								  </ul>
+                              </li>
+							  <li class="cat" data-cat="Webhooki">
+                                  <div class="cat-row">
+                                      <span class="tick clickable cat-tick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz kategorię: Webhooki"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+                                      <span class="cat-title">Webhooki</span>
+                                      <a href="#" class="pill clickable copy-one cat-copy" data-tip="Skopiuj kategorię" draggable="false">Kopiuj</a>
+                                  </div>
+                                  <ul class="cat-list">
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Utworzenie webhooka</</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana avatara webhooka</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana nazwy webhooka</span></li>
+                                      <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Zmiana kanału webhooka</span></li>
+									  <li class="item"><span class="tick clickable" role="button" tabindex="0" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span><span class="txt">Usunięcie webhooka</span></li>
+								  </ul>
+                              </li>
+                          </ul>
+                      </div>
+                      <div class="scrollbar" id="customScrollbar" aria-hidden="true">
+                          <div class="scrollbar-thumb" id="customScrollbarThumb"></div>
+                      </div>
+                  </div>
+              </li>
+          </ul>
+      </section>
+
+      <div class="creditbar" id="creditbar">
+        <div class="credit-left">
+          <div class="item selectall-btn" id="selectAllWrap">
+            <span class="tick clickable" id="selectAllTick" role="button" tabindex="0" aria-pressed="false" aria-label="Zaznacz wszystko"><svg viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2 9 19l11-11-1.5-1.5z"/></svg></span>
+            <span class="credit-label selectall-label" id="selectAllText">Zaznacz wszystko</span>
+            <a href="#" class="clickable" id="copySelected" data-tip="Skopiuj zaznaczone" draggable="false">Kopiuj</a>
+            <span class="selectall-count" id="selectAllCount">0/0</span>
+          </div>
+        </div>
+        <div class="credit-right">
+          <span class="credit-dot"></span>
+          <span class="credit-label">Wykonał<span class="credit-sep">:</span></span>
+          <a href="#" class="credit-pill clickable" id="openAuthor" data-tip="Znajdź autora" draggable="false">rajec2000</a>
+        </div>
+      </div>
+  </div>
+</main>
+
+<div id="page-end-space" aria-hidden="true"></div>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+            <div>
+                <div class="modal-title" id="modalTitle">Profil autora</div>
+                <div class="modal-sub">Otwórz profil autora <b id="authorNick" class="clickable" role="button" tabindex="0" aria-label="Skopiuj nick autora" data-tip="Skopiuj nick autora" draggable="false">rajec2000</b> na wybranej platformie</div>
+            </div>
+            <button class="modal-close clickable" id="closeModal" aria-label="Zamknij" data-tip="Zamknij" type="button">✕</button>
+        </div>
+        <div class="modal-body">
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil Discord w aplikacji</span>
+                    </div>
+                    <div class="profile-sub">
+                        <span>Nie otworzyło?</span>
+                        <a class="pill clickable" href="https://discord.com/users/269894902978969602" target="_blank" rel="noopener" draggable="false">Otwórz w przeglądarce</a>
+                    </div>
+                </div>
+                <div class="profile-icon clickable" id="discordBtn" data-tip="Otwórz w Discord" role="button" tabindex="0" aria-label="Otwórz w Discord">
+                    <img alt="Discord" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" draggable="false">
+                </div>
+            </div>
+
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil GitHub</span>
+                    </div>
+                    <div class="profile-sub"><span>Profil w serwisie GitHub</span></div>
+                </div>
+                <a class="profile-icon clickable" href="https://github.com/rajec2000" target="_blank" rel="noopener" data-tip="Otwórz GitHub" aria-label="Otwórz GitHub" draggable="false">
+                    <img alt="GitHub" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" draggable="false">
+                </a>
+            </div>
+
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil Steam</span>
+                    </div>
+                    <div class="profile-sub"><span>Profil społeczności Steam</span></div>
+                </div>
+                <a class="profile-icon clickable" href="https://steamcommunity.com/id/rajec2000/" target="_blank" rel="noopener" data-tip="Otwórz w Steam" aria-label="Otwórz w Steam" draggable="false">
+                    <img alt="Steam" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/steam.svg" draggable="false">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="../../js/pages.js"></script>
+</body>
+</html>

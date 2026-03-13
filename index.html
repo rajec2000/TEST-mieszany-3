@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel logów</title>
+
+<meta name="description" content="Panel przejścia do stron z logami.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+<link rel="icon" type="image/gif" href="assets/favicon.ico">
+<link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+<main id="page">
+    <div class="col">
+        <section class="main-box" aria-label="Panel logów">
+            <div class="main-head">
+                <div class="badge"><span class="badge-dot" aria-hidden="true"></span></div>
+                <div>
+                    <div class="main-title">Panel logów</div>
+                    <div class="main-hint">Przejście do zakresów zdarzeń logów</div>
+                </div>
+            </div>
+
+            <ul class="links">
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-moderacyjne" data-key="logi-moderacyjne" draggable="false"><span class="link-dot"></span><span class="link-text">Logi moderacyjne</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-uzytkownikow" data-key="logi-uzytkownikow" draggable="false"><span class="link-dot"></span><span class="link-text">Logi użytkowników</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-wiadomosci" data-key="logi-wiadomosci" draggable="false"><span class="link-dot"></span><span class="link-text">Logi wiadomości</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-kanalow-glosowych" data-key="logi-kanalow-glosowych" draggable="false"><span class="link-dot"></span><span class="link-text">Logi kanałów głosowych</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-automatycznej-moderacji" data-key="logi-automatycznej-moderacji" draggable="false"><span class="link-dot"></span><span class="link-text">Logi automatycznej moderacji</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=tempvoice" data-key="tempvoice" draggable="false"><span class="link-dot"></span><span class="link-text">Logi kanałów tymczasowych</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-zgloszen" data-key="logi-zgloszen" draggable="false"><span class="link-dot"></span><span class="link-text">Logi zgłoszeń</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-systemowe" data-key="logi-systemowe" draggable="false"><span class="link-dot"></span><span class="link-text">Logi systemowe</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-konfiguracji-kanalow" data-key="logi-konfiguracji-kanalow" draggable="false"><span class="link-dot"></span><span class="link-text">Logi konfiguracji kanałów</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-rol" data-key="logi-rol" draggable="false"><span class="link-dot"></span><span class="link-text">Logi ról</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-integracji" data-key="logi-integracji" draggable="false"><span class="link-dot"></span><span class="link-text">Logi integracji</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=logi-linkow-zaproszen" data-key="logi-linkow-zaproszen" draggable="false"><span class="link-dot"></span><span class="link-text">Logi linków zaproszeń</span></a></li>
+                <li><a class="link-card clickable go-link" href="pages/go/index.html?key=test-redirect" data-key="test-redirect" draggable="false"><span class="link-dot"></span><span class="link-text">Test przekierowania</span></a></li>
+            </ul>
+        </section>
+
+        <div class="creditbar" id="creditbar">
+            <div class="credit-right">
+                <span class="credit-dot"></span>
+                <span class="credit-label">Wykonał<span class="credit-sep">:</span></span>
+                <a href="#" class="credit-pill clickable" id="openAuthor" data-tip="Znajdź autora" draggable="false">rajec2000</a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div class="modal-backdrop" id="modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-head">
+            <div>
+                <div class="modal-title" id="modalTitle">Profil autora</div>
+                <div class="modal-sub">
+                    Otwórz profil autora
+                    <b id="authorNick" class="clickable" role="button" tabindex="0" aria-label="Skopiuj nick autora" data-tip="Skopiuj nick autora" draggable="false">rajec2000</b>
+                    na wybranej platformie
+                </div>
+            </div>
+            <button class="modal-close clickable" id="closeModal" aria-label="Zamknij" data-tip="Zamknij" type="button">✕</button>
+        </div>
+
+        <div class="modal-body">
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil Discord w aplikacji</span>
+                    </div>
+                    <div class="profile-sub">
+                        <span>Nie otworzyło?</span>
+                        <a class="pill clickable" href="https://discord.com/users/269894902978969602" target="_blank" rel="noopener" draggable="false">Otwórz w przeglądarce</a>
+                    </div>
+                </div>
+                <div class="profile-icon clickable" id="discordBtn" data-tip="Otwórz w Discord" role="button" tabindex="0" aria-label="Otwórz w Discord">
+                    <img alt="Discord" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/discord.svg" draggable="false">
+                </div>
+            </div>
+
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil GitHub</span>
+                    </div>
+                    <div class="profile-sub"><span>Profil w serwisie GitHub</span></div>
+                </div>
+                <a class="profile-icon clickable" href="https://github.com/rajec2000" target="_blank" rel="noopener" data-tip="Otwórz GitHub" aria-label="Otwórz GitHub" draggable="false">
+                    <img alt="GitHub" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" draggable="false">
+                </a>
+            </div>
+
+            <div class="profile-row">
+                <div class="profile-left">
+                    <div class="profile-line">
+                        <span class="profile-check"></span>
+                        <span class="profile-title">Otwórz profil Steam</span>
+                    </div>
+                    <div class="profile-sub"><span>Profil społeczności Steam</span></div>
+                </div>
+                <a class="profile-icon clickable" href="https://steamcommunity.com/id/rajec2000/" target="_blank" rel="noopener" data-tip="Otwórz w Steam" aria-label="Otwórz w Steam" draggable="false">
+                    <img alt="Steam" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/steam.svg" draggable="false">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="js/index.js"></script>
+</body>
+</html>

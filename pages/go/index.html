@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szybkie przekierowanie</title>
+
+<meta name="description" content="Szybkie przekierowanie do wybranej strony.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+
+<link rel="icon" type="image/gif" href="../../assets/favicon.ico">
+<link rel="stylesheet" href="../../css/go.css">
+
+<style>
+  .wrap { opacity: 0; }
+  body.ready .wrap { opacity: 1; transition: opacity .2s ease; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="box" aria-label="Szybkie przekierowanie">
+    <h1 class="title" id="goTitle">Przygotowywanie przekierowania</h1>
+    <p class="text" id="goText">Trwa otwieranie wybranej strony.</p>
+    <div class="target" id="goTarget">—</div>
+
+    <div class="actions">
+      <a class="btn" id="goNowBtn" href="../../">Przejdź teraz</a>
+      <a class="btn" id="goBackBtn" href="../../">Powróć do panelu</a>
+    </div>
+  </main>
+</div>
+
+<script src="../../js/go-profiles.js"></script>
+<script src="../../js/go.js"></script>
+</body>
+</html>
